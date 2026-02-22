@@ -150,6 +150,7 @@ export default function HomeClient() {
                         <PaginationContent className="flex-wrap gap-1">
                             <PaginationItem>
                                 <PaginationPrevious
+                                    size="default"
                                     onClick={() => page > 1 && goToPage(page - 1)}
                                     className={page <= 1 ? "pointer-events-none opacity-30" : "cursor-pointer"}
                                 />
@@ -161,6 +162,7 @@ export default function HomeClient() {
                                         <PaginationEllipsis />
                                     ) : (
                                         <PaginationLink
+                                            size="default"
                                             isActive={num === page}
                                             onClick={() => goToPage(num as number)}
                                             className="cursor-pointer"
@@ -173,6 +175,7 @@ export default function HomeClient() {
 
                             <PaginationItem>
                                 <PaginationNext
+                                    size="default"
                                     onClick={() => page < totalPages && goToPage(page + 1)}
                                     className={page >= totalPages ? "pointer-events-none opacity-30" : "cursor-pointer"}
                                 />
